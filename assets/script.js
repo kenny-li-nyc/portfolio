@@ -129,7 +129,7 @@ const files = {
     `
   },
 
-  cdrivecleanup: { label: 'Cdrive-Cleanup.md', isAutomation: true, key: 'cdrivecleanup' },
+  cdrivecleanup: { label: 'Get-WindowsCapacityManagement.md', isAutomation: true, key: 'cdrivecleanup' },
   hp: { label: 'get-hpfailure.md', isAutomation: true, key: 'hp' },
 
   skills: {
@@ -400,7 +400,7 @@ const commandMap = {
   'get-skills': 'skills',
   'get-readme': 'readme',
   'get-about': 'readme',
-  'get-cdrivecleanup': 'cdrivecleanup',
+  'get-WindowsCapacityManagement': 'cdrivecleanup',
   'get-hpfailure': 'hp',
   'get-automation': 'cdrivecleanup'
 };
