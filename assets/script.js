@@ -6,29 +6,35 @@
 
 const automationData = {
   cdrivecleanup: {
-    title: 'Enterprise C: Drive Cleanup Automation',
+    title: 'OS Drive Capacity Management at Enterprise Scale',
     currentView: 'before',
-    beforeLabel: 'Disk space issues were handled reactively. Engineers investigated individual servers, identified removable files, performed cleanup manually, and retried failed patching activities.',
-    afterLabel: 'A distributed automation solution proactively maintains disk space across thousands of Windows servers by executing cleanup locally as Local System, eliminating the need for a privileged service account while reducing manual intervention and providing centralized reporting for operational visibility.',
+    beforeLabel: 'Capacity exhaustion on OS drives was treated as an incident, not an operational pattern. Engineers responded server by server after patching failures or monitoring alerts surfaced the problem. There was no standardized remediation, no visibility into what was consuming space, and no mechanism to distinguish servers needing routine cleanup from those with deeper application-layer issues.',
+    afterLabel: 'A lifecycle-based capacity management solution standardized remediation across 7,000+ Windows servers, captured before/after metrics and contributor data centrally, and generated reporting that enabled pattern identification. The process shifted from reactive troubleshooting to controlled capacity management with clear ownership boundaries between infrastructure and application teams.',
     beforeSteps: [
-      'Disk space alert generated',
-      'Engineer investigates server',
-      'Identify cleanup candidates',
-      'Perform manual cleanup',
-      'Validate free space',
-      'Retry patching or maintenance activity'
+      'Patching activity fails due to insufficient OS drive space',
+      'Alert fires or engineer discovers capacity issue reactively',
+      'Individual server investigated manually, no standard approach',
+      'Ad hoc cleanup performed based on engineer judgment',
+      'No before/after metrics captured, no pattern tracking',
+      'Recurring servers re-enter the same reactive cycle',
+      'Application-layer contributors not distinguished from OS-layer issues',
+      'No structured path to engage application owners'
     ],
     afterSteps: [
-      'Scheduled task executes locally as Local System',
-      'Retention-based cleanup policies run automatically',
-      'Cleanup results forwarded to central reporting',
-      'Most servers remain patch-ready without intervention',
-      'Exception servers identified for targeted investigation'
+      'Scheduled automation executes locally as Local System across server fleet',
+      'Standardized remediation policies applied consistently at scale',
+      'Before/after capacity metrics and contributor data captured per server',
+      'Configuration state and non-standard data locations collected for analysis',
+      'Results forwarded to centralized reporting and visualized through dashboards',
+      'Recurring problem servers identified through post-remediation pattern analysis',
+      'Servers separated into auto-remediated vs. requiring application owner engagement',
+      'Operations gains structured basis for cross-team ownership conversations'
     ],
     metrics: [
-      { label: 'servers covered', value: '7,000+' },
-      { label: 'manual cleanup', value: '↓ significantly' },
-      { label: 'patching reliability', value: '↑ improved' }
+      { label: 'fleet coverage', value: '7,000+ servers' },
+      { label: 'remediation consistency', value: 'standardized vs. ad hoc' },
+      { label: 'process model', value: 'reactive → proactive' },
+      { label: 'ownership clarity', value: 'infra vs. app team separation' }
     ]
   },
   hp: {
