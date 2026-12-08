@@ -6,7 +6,7 @@
 
 const automationData = {
   cdrivecleanup: {
-    title: 'OS Drive Capacity Management at Enterprise Scale',
+    title: 'OS Drive Space Management at Enterprise Scale',
     currentView: 'before',
     beforeLabel: 'Capacity exhaustion on OS drives was treated as an incident, not an operational pattern. Engineers responded server by server after patching failures or monitoring alerts surfaced the problem. There was no standardized remediation, no visibility into what was consuming space, and no mechanism to distinguish servers needing routine cleanup from those with deeper application-layer issues.',
     afterLabel: 'A lifecycle-based capacity management solution standardized remediation across 7,000+ Windows servers, captured before/after metrics and contributor data centrally, and generated reporting that enabled pattern identification. The process shifted from reactive troubleshooting to controlled capacity management with clear ownership boundaries between infrastructure and application teams.',
@@ -129,7 +129,7 @@ const files = {
     `
   },
 
-  cdrivecleanup: { label: 'Capacity-Management.md', isAutomation: true, key: 'cdrivecleanup' },
+  cdrivecleanup: { label: 'Optimize-ServerDiskUtilization.md', isAutomation: true, key: 'cdrivecleanup' },
   hp: { label: 'get-hpfailure.md', isAutomation: true, key: 'hp' },
 
   skills: {
@@ -400,7 +400,7 @@ const commandMap = {
   'get-skills': 'skills',
   'get-readme': 'readme',
   'get-about': 'readme',
-  'Capacity-Management': 'cdrivecleanup',
+  'Optimize-ServerDiskUtilization': 'cdrivecleanup',
   'get-hpfailure': 'hp',
   'get-automation': 'cdrivecleanup'
 };
